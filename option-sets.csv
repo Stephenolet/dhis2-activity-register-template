@@ -1,0 +1,62 @@
+option_set,option
+Activity type,Training
+Activity type,Awareness session
+Activity type,Community dialogue
+Activity type,Monitoring visit
+Activity type,Distribution
+Activity type,Construction or repair
+Activity type,Referral follow-up
+Activity type,Coordination meeting
+Activity type,Mentorship or coaching
+Activity type,Supervision visit
+Activity type,Assessment
+Activity type,Other
+Sector,Community-based protection
+Sector,Gender-based violence prevention
+Sector,Child protection
+Sector,Shelter and household items
+Sector,Cash assistance
+Sector,Monitoring and evaluation
+Sector,Coordination
+Contribution type,Direct output
+Contribution type,Supporting activity
+Contribution type,Verification activity
+Contribution type,Follow-up activity
+Contribution type,Coordination activity
+Evidence type,Attendance sheet
+Evidence type,Activity report
+Evidence type,Photographs
+Evidence type,Meeting minutes
+Evidence type,Distribution list
+Evidence type,Verification checklist
+Evidence type,Other
+Verification status,Pending
+Verification status,Verified
+Verification status,Rejected
+Verification status,Needs correction
+Verification status,Duplicate
+Target group,Community members
+Target group,Community leaders
+Target group,Women and girls
+Target group,Men and boys
+Target group,Children
+Target group,Persons with disabilities
+Target group,Older persons
+Target group,Partner staff
+Target group,Service providers
+Target group,Other
+Yes or no,Yes
+Yes or no,No
+Follow-up status,Not started
+Follow-up status,In progress
+Follow-up status,Completed
+Follow-up status,Overdue
+Follow-up status,Cancelled
+Indicator code,IND-01
+Indicator code,IND-02
+Indicator code,IND-03
+Indicator code,IND-04
+Indicator code,IND-05
+Indicator code,IND-06
+Indicator code,IND-07
+Indicator code,IND-08

@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "DHIS2 Activity and Training Register Template",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Template for a DHIS2 event programme that records trainings, visits, distributions and other activities, linked to indicator codes, evidence and supervisor verification. Includes 59 data element definitions, nine option sets, offline scripts to build and check the metadata file, a data quality check run on fictional records, a dashboard plan, and a procedure for household tracking with QR cards. All sites, codes and records are fictional.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "DHIS2",
+    "event programme",
+    "activity monitoring",
+    "data quality",
+    "humanitarian information management"
+  ]
+}

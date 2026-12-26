@@ -1,0 +1,60 @@
+section,code,name,value_type,option_set,compulsory
+Identification,activity_ref,Activity reference,TEXT,,no
+Identification,activity_title,Activity title,TEXT,,yes
+Identification,activity_type,Activity type,TEXT,Activity type,yes
+Identification,sector,Sector,TEXT,Sector,yes
+Identification,sub_sector,Sub-sector,TEXT,,no
+Identification,start_time,Start time,TIME,,no
+Identification,end_time,End time,TIME,,no
+Identification,reporting_week,Reporting week,TEXT,,no
+Identification,reporting_month,Reporting month,TEXT,,no
+Identification,implementing_partner,Implementing partner,TEXT,,yes
+Identification,responsible_role,Responsible role or staff code,TEXT,,yes
+Identification,venue,Venue,TEXT,,no
+Identification,venue_location,Venue location,COORDINATE,,no
+Indicator link,primary_indicator,Primary indicator code,TEXT,Indicator code,no
+Indicator link,primary_indicator_name,Primary indicator name,LONG_TEXT,,no
+Indicator link,secondary_indicator,Secondary indicator code,TEXT,Indicator code,no
+Indicator link,contribution_type,Contribution type,TEXT,Contribution type,yes
+Indicator link,output_count,Output count from activity,INTEGER_ZERO_OR_POSITIVE,,no
+Indicator link,output_description,Output description,LONG_TEXT,,no
+Training,training_topic,Training topic,TEXT,,no
+Training,training_objective,Training objective,LONG_TEXT,,no
+Training,facilitator_role,Facilitator role,TEXT,,no
+Training,duration_hours,Duration in hours,NUMBER,,no
+Training,sessions,Number of sessions,INTEGER_ZERO_OR_POSITIVE,,no
+Training,target_group,Target group,TEXT,Target group,no
+Training,invited,Number invited,INTEGER_ZERO_OR_POSITIVE,,no
+Training,attended,Number attended,INTEGER_ZERO_OR_POSITIVE,,no
+Training,completed,Number who completed the training,INTEGER_ZERO_OR_POSITIVE,,no
+Training,pre_test_done,Pre-test done,TEXT,Yes or no,no
+Training,post_test_done,Post-test done,TEXT,Yes or no,no
+Training,pre_test_mean,Mean pre-test score (percent),NUMBER,,no
+Training,post_test_mean,Mean post-test score (percent),NUMBER,,no
+Participants,girls,Girls,INTEGER_ZERO_OR_POSITIVE,,no
+Participants,boys,Boys,INTEGER_ZERO_OR_POSITIVE,,no
+Participants,women,Women,INTEGER_ZERO_OR_POSITIVE,,no
+Participants,men,Men,INTEGER_ZERO_OR_POSITIVE,,no
+Participants,girls_disability,Girls with a disability,INTEGER_ZERO_OR_POSITIVE,,no
+Participants,boys_disability,Boys with a disability,INTEGER_ZERO_OR_POSITIVE,,no
+Participants,women_disability,Women with a disability,INTEGER_ZERO_OR_POSITIVE,,no
+Participants,men_disability,Men with a disability,INTEGER_ZERO_OR_POSITIVE,,no
+Participants,participants_total,Total participants,INTEGER_ZERO_OR_POSITIVE,,no
+Participants,disability_total,Total participants with a disability,INTEGER_ZERO_OR_POSITIVE,,no
+Evidence,evidence_type,Main evidence type,TEXT,Evidence type,no
+Evidence,attendance_sheet,Attendance sheet available,TEXT,Yes or no,no
+Evidence,activity_report,Activity report available,TEXT,Yes or no,no
+Evidence,photographs,Photographs available,TEXT,Yes or no,no
+Evidence,meeting_minutes,Meeting minutes available,TEXT,Yes or no,no
+Evidence,distribution_list,Distribution list available,TEXT,Yes or no,no
+Evidence,evidence_reference,Evidence file reference,TEXT,,no
+Verification,verification_status,Supervisor verification status,TEXT,Verification status,no
+Verification,verified_by_role,Verified by (role or staff code),TEXT,,no
+Verification,verification_date,Verification date,DATE,,no
+Verification,verification_comments,Verification comments,LONG_TEXT,,no
+Follow-up,follow_up_required,Follow-up required,TEXT,Yes or no,no
+Follow-up,follow_up_action,Follow-up action,LONG_TEXT,,no
+Follow-up,follow_up_role,Role responsible for follow-up,TEXT,,no
+Follow-up,follow_up_due,Follow-up due date,DATE,,no
+Follow-up,follow_up_status,Follow-up status,TEXT,Follow-up status,no
+Follow-up,remarks,General remarks,LONG_TEXT,,no

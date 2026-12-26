@@ -1,0 +1,9 @@
+code,name,level,parent
+DEMO_REGION,Demo Region,1,
+SITE_A,Site A,2,DEMO_REGION
+SITE_B,Site B,2,DEMO_REGION
+SITE_C,Site C,2,DEMO_REGION
+SITE_A_Z1,Site A Zone 1,3,SITE_A
+SITE_A_Z2,Site A Zone 2,3,SITE_A
+SITE_B_Z1,Site B Zone 1,3,SITE_B
+SITE_C_Z1,Site C Zone 1,3,SITE_C
